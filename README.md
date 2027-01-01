@@ -63,6 +63,13 @@ One console replaces the separate tools and scripts each database engine usually
 
 ## How it works
 
+### One HA address
+
+<p align="center"><img src="images/ha-virtual-ip.svg" alt="Animation: applications connect to one virtual IP held by proxy 1, which sends them to the node that takes writes; proxy 1 stops, proxy 2 takes the same address within seconds and applications keep connecting; proxy 1 comes back as the standby" width="100%"></p>
+<p align="center"><sub>Two proxies share one virtual IP. The proxy that holds it sends every connection to the node that takes writes. If it stops, the other proxy takes the same address within seconds, so applications never change their connection settings. <a href="https://docs.stratumcc.com/ha-endpoint">HA address guide</a></sub></p>
+
+### Automatic failover inside a cluster
+
 <p align="center"><img src="images/cluster-failover.svg" alt="Animation: applications write through one virtual IP to node 1; node 1 goes offline; the Stratum CC controller checks every member, fences node 1 and promotes node 2; traffic follows to node 2 and node 1 rejoins as a replica; 0 confirmed writes lost" width="100%"></p>
 <p align="center"><sub>A failover as Stratum CC runs it: the safe replica is promoted, the old primary is fenced first, and no confirmed write is lost.</sub></p>
 
