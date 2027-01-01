@@ -13,7 +13,7 @@
 <tr>
 <td align="center" width="50%" valign="top">
 <a href="https://github.com/stratumcc/stratum-cc"><img src="https://img.shields.io/badge/📘%20stratum--cc-product%20and%20docs-6d4aff?style=for-the-badge" alt="stratum-cc repository"></a>
-<br><sub>Docs, install guide and 10 PDF guides</sub>
+<br><sub>Docs, install guide and 11 PDF guides</sub>
 </td>
 <td align="center" width="50%" valign="top">
 <a href="https://github.com/stratumcc/developer-guides"><img src="https://img.shields.io/badge/🧑‍💻%20developer--guides-tested%20code-2dd4bf?style=for-the-badge" alt="developer-guides repository"></a>
@@ -83,7 +83,7 @@ One console replaces the separate tools and scripts each database engine usually
 <td width="50%" valign="top">
 
 ### 📘 [stratum-cc](https://github.com/stratumcc/stratum-cc)
-The product: what Stratum CC does, how it works, the install guide, the changelog and ten PDF guides (user guide, failover, disaster recovery, AWS, self-hosted, test report).
+The product: what Stratum CC does, how it works, the install guide, the changelog and eleven PDF guides (user guide, failover, disaster recovery, AWS, self-hosted, test report).
 
 </td>
 <td width="50%" valign="top">
