@@ -63,6 +63,11 @@ One console replaces the separate tools and scripts each database engine usually
 
 ## How it works
 
+### Without an HA address (no HAProxy, no virtual IP)
+
+<p align="center"><img src="images/no-ha-address.svg" alt="Animation: applications connect straight to the primary node; it stops and a new primary is promoted, but every application still points at the stopped node and has to be changed by hand" width="100%"></p>
+<p align="center"><sub>The usual problem: applications are set up with the primary's own address. The replicas copy every change, and when the primary stops the cluster can promote one of them, but every application still points at the old primary until someone changes it.</sub></p>
+
 ### One HA address
 
 <p align="center"><img src="images/ha-virtual-ip.svg" alt="Animation: applications connect to one virtual IP held by proxy 1, which sends them to the node that takes writes; proxy 1 stops, proxy 2 takes the same address within seconds and applications keep connecting; proxy 1 comes back as the standby" width="100%"></p>
