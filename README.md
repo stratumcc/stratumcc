@@ -83,6 +83,11 @@ One console replaces the separate tools and scripts each database engine usually
 <p align="center"><img src="images/dr-failover.svg" alt="Animation: a main data centre and a DR data centre, each with a three-node cluster; the main site is lost, the standby controller promotes the DR site and applications follow the DNS name there" width="100%"></p>
 <p align="center"><sub>A read-only DR site follows the main cluster over TLS. If the main data centre is lost, the standby controller promotes the DR site; a planned switchover loses nothing. <a href="https://stratumcc.com/disaster-recovery/">How DR works</a></sub></p>
 
+### A witness in a third site
+
+<p align="center"><img src="images/dr-witness.svg" alt="Animation: a witness at 203.0.113.50 in a third site checks the database port of every server of the main site (192.0.2.11 to .13) and the DR site (198.51.100.11 to .13); the main site is cut off; after 60 seconds the witness and the controller agree, a critical alarm appears, a person clicks Fail over (witness confirms), the epoch goes up at the witness first, the DR site is promoted and db.example.com moves to 198.51.100.20" width="100%"></p>
+<p align="center"><sub>A small witness (the same signed program, run as <code>stratum witness</code>) watches both sites from a third place and holds each DR pair's epoch. When it and the controller both lose the main site, the failover becomes one click. Nothing moves by itself. Example addresses. <a href="https://stratumcc.com/assets/docs/stratum-cc-dr-witness-guide.pdf">DR Witness Guide (PDF)</a></sub></p>
+
 1. **The controller** is one Linux server with the web console. It keeps secrets encrypted and runs every task as a job with a full log.
 2. **The database servers** run only the database. The controller reaches them over SSH and checks each step before the next one.
 3. **Applications** connect to one virtual IP. After a failover the same address leads to the new writer within seconds.
