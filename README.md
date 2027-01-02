@@ -32,6 +32,12 @@ One console replaces the separate tools and scripts each database engine usually
 
 <p align="center"><img src="images/dashboard.webp" alt="The Stratum CC dashboard: every cluster, its nodes and open alarms on one page" width="92%"></p>
 
+## Production ready, tested, verifiable
+
+Stratum CC is **production ready**. Every failover, live migration and DR drill is tested on real servers for every supported engine, with an application writing the whole time and every confirmed write checked afterwards on every node: **0 of 426,164** confirmed writes lost in 32 failover scenarios on six engines, **0 of 3,067,439** in a full data-centre drill. Every release is signed (Ed25519), lists its SHA-256 checksums and is checked for known vulnerabilities before it is published.
+
+How it is tested, how to verify a release, what it does on your servers and a safe path to production: **[Trust and testing](https://stratumcc.com/trust/)** · [Release test report](https://stratumcc.com/test-results/)
+
 ## What it does
 
 <table>
@@ -130,5 +136,5 @@ Then open `https://SERVER-IP:9443` and create the first administrator. Full guid
 | **Subscription** | More clusters and nodes, on request |
 
 <p align="center">
-<a href="https://stratumcc.com/"><b>Website</b></a> · <a href="https://docs.stratumcc.com/"><b>Documentation</b></a> · <a href="https://stratumcc.com/video-guide/"><b>Video guides</b></a> · <a href="https://stratumcc.com/test-results/"><b>Test results</b></a> · <a href="https://stratumcc.com/contact/"><b>Contact</b></a>
+<a href="https://stratumcc.com/"><b>Website</b></a> · <a href="https://docs.stratumcc.com/"><b>Documentation</b></a> · <a href="https://stratumcc.com/video-guide/"><b>Video guides</b></a> · <a href="https://stratumcc.com/test-results/"><b>Test results</b></a> · <a href="https://stratumcc.com/trust/"><b>Trust and testing</b></a> · <a href="https://stratumcc.com/contact/"><b>Contact</b></a>
 </p>
