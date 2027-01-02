@@ -4,7 +4,7 @@
 
 <h2 align="center">Your database clusters, orchestrated. On servers you own.</h2>
 
-<p align="center"><a href="https://stratumcc.com/resources/#releases"><img src="https://img.shields.io/badge/release-1.9.240-6d4aff?style=for-the-badge" alt="Latest release"></a> <a href="https://docs.stratumcc.com/"><img src="https://img.shields.io/badge/docs-docs.stratumcc.com-2dd4bf?style=for-the-badge" alt="Documentation"></a> <a href="https://stratumcc.com/"><img src="https://img.shields.io/badge/web-stratumcc.com-1e1b4b?style=for-the-badge" alt="Website"></a> <a href="https://demo.stratumcc.com/"><img src="https://img.shields.io/badge/live%20demo-open-f59e0b?style=for-the-badge" alt="Live demo"></a></p>
+<p align="center"><a href="https://stratumcc.com/resources/#releases"><img src="https://img.shields.io/badge/release-1.9.241-6d4aff?style=for-the-badge" alt="Latest release"></a> <a href="https://docs.stratumcc.com/"><img src="https://img.shields.io/badge/docs-docs.stratumcc.com-2dd4bf?style=for-the-badge" alt="Documentation"></a> <a href="https://stratumcc.com/"><img src="https://img.shields.io/badge/web-stratumcc.com-1e1b4b?style=for-the-badge" alt="Website"></a> <a href="https://demo.stratumcc.com/"><img src="https://img.shields.io/badge/live%20demo-open-f59e0b?style=for-the-badge" alt="Live demo"></a></p>
 
 <p align="center"><img src="images/db-postgres.svg" height="44" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="images/db-percona.svg" height="44" alt="Percona XtraDB Cluster" title="Percona XtraDB Cluster"> &nbsp; <img src="images/db-mariadb.svg" height="44" alt="MariaDB Galera" title="MariaDB Galera"> &nbsp; <img src="images/db-mongodb.svg" height="44" alt="MongoDB" title="MongoDB"> &nbsp; <img src="images/db-redis.svg" height="44" alt="Redis and Valkey" title="Redis and Valkey"> &nbsp; <img src="images/db-mssql.svg" height="44" alt="Microsoft SQL Server" title="Microsoft SQL Server"></p>
 <p align="center"><sub>PostgreSQL · Percona XtraDB Cluster · MariaDB Galera · MongoDB · Redis · Valkey · Microsoft SQL Server</sub></p>
@@ -113,7 +113,7 @@ The product: what Stratum CC does, how it works, the install guide, the changelo
 <td width="50%" valign="top">
 
 ### 🧑‍💻 [developer-guides](https://github.com/stratumcc/developer-guides)
-Tested sample code for **9 languages** and **5 databases**: verified TLS with the cluster CA, the HA endpoint, and retries that never write a transaction twice.
+Tested sample code for **9 languages** and **5 databases**: verified TLS with the cluster CA, Stratum HA, and retries that never write a transaction twice.
 
 </td>
 </tr>
