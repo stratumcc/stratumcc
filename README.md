@@ -4,7 +4,7 @@
 
 <h2 align="center">Your database clusters, orchestrated. On servers you own.</h2>
 
-<p align="center"><a href="https://stratumcc.com/resources/#releases"><img src="https://img.shields.io/badge/release-1.9.243-6d4aff?style=for-the-badge" alt="Latest release"></a> <a href="https://docs.stratumcc.com/"><img src="https://img.shields.io/badge/docs-docs.stratumcc.com-2dd4bf?style=for-the-badge" alt="Documentation"></a> <a href="https://stratumcc.com/"><img src="https://img.shields.io/badge/web-stratumcc.com-1e1b4b?style=for-the-badge" alt="Website"></a> <a href="https://demo.stratumcc.com/"><img src="https://img.shields.io/badge/live%20demo-open-f59e0b?style=for-the-badge" alt="Live demo"></a></p>
+<p align="center"><a href="https://stratumcc.com/resources/#releases"><img src="https://img.shields.io/badge/release-1.9.244-6d4aff?style=for-the-badge" alt="Latest release"></a> <a href="https://docs.stratumcc.com/"><img src="https://img.shields.io/badge/docs-docs.stratumcc.com-2dd4bf?style=for-the-badge" alt="Documentation"></a> <a href="https://stratumcc.com/"><img src="https://img.shields.io/badge/web-stratumcc.com-1e1b4b?style=for-the-badge" alt="Website"></a> <a href="https://demo.stratumcc.com/"><img src="https://img.shields.io/badge/live%20demo-open-f59e0b?style=for-the-badge" alt="Live demo"></a></p>
 
 <p align="center"><img src="images/db-postgres.svg" height="44" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="images/db-percona.svg" height="44" alt="Percona XtraDB Cluster" title="Percona XtraDB Cluster"> &nbsp; <img src="images/db-mariadb.svg" height="44" alt="MariaDB Galera" title="MariaDB Galera"> &nbsp; <img src="images/db-mongodb.svg" height="44" alt="MongoDB" title="MongoDB"> &nbsp; <img src="images/db-redis.svg" height="44" alt="Redis and Valkey" title="Redis and Valkey"> &nbsp; <img src="images/db-mssql.svg" height="44" alt="Microsoft SQL Server" title="Microsoft SQL Server"></p>
 <p align="center"><sub>PostgreSQL · Percona XtraDB Cluster · MariaDB Galera · MongoDB · Redis · Valkey · Microsoft SQL Server</sub></p>
@@ -50,7 +50,7 @@ How it is tested, how to verify a release, what it does on your servers and a sa
 
 **🔁 Safe automatic failover**<br>The member that holds every confirmed write is promoted; the old writer is fenced first.
 
-**🌐 One HA address**<br>Two proxies share one virtual IP that always leads to the node that takes writes.
+**🌐 Stratum HA**<br>Two proxies share one virtual IP that always leads to the node that takes writes.
 
 </td>
 <td width="50%" valign="top">
@@ -69,15 +69,15 @@ How it is tested, how to verify a release, what it does on your servers and a sa
 
 ## How it works
 
-### Without an HA address (no HAProxy, no virtual IP)
+### Without Stratum HA (no HAProxy, no virtual IP)
 
 <p align="center"><img src="images/no-ha-address.svg" alt="Animation: applications connect straight to the primary node; it stops and a new primary is promoted, but every application still points at the stopped node and has to be changed by hand" width="100%"></p>
 <p align="center"><sub>The usual problem: applications are set up with the primary's own address. The replicas copy every change, and when the primary stops the cluster can promote one of them, but every application still points at the old primary until someone changes it.</sub></p>
 
-### One HA address
+### Stratum HA: one address
 
 <p align="center"><img src="images/ha-virtual-ip.svg" alt="Animation: applications connect to one virtual IP held by proxy 1, which sends them to the node that takes writes; proxy 1 stops, proxy 2 takes the same address within seconds and applications keep connecting; proxy 1 comes back as the standby" width="100%"></p>
-<p align="center"><sub>Two proxies share one virtual IP. The proxy that holds it sends every connection to the node that takes writes. If it stops, the other proxy takes the same address within seconds, so applications never change their connection settings. <a href="https://docs.stratumcc.com/ha-endpoint">HA address guide</a></sub></p>
+<p align="center"><sub>Two proxies share one virtual IP. The proxy that holds it sends every connection to the node that takes writes. If it stops, the other proxy takes the same address within seconds, so applications never change their connection settings. <a href="https://docs.stratumcc.com/ha-endpoint">Stratum HA guide</a></sub></p>
 
 ### Automatic failover inside a cluster
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="Stratum CC HA address: two proxies share one virtual IP that leads to the node that takes writes; proxy 1 stops, proxy 2 takes the same address within seconds and applications keep connecting to it">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="Stratum HA: two proxies share one virtual IP that leads to the node that takes writes; proxy 1 stops, proxy 2 takes the same address within seconds and applications keep connecting to it">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e0a2a"/><stop offset="1" stop-color="#1d1548"/></linearGradient>
 <radialGradient id="halo" cx="0.5" cy="0.3" r="0.6"><stop offset="0" stop-color="#6d4aff" stop-opacity="0.35"/><stop offset="1" stop-color="#6d4aff" stop-opacity="0"/></radialGradient>
@@ -10,7 +10,7 @@
 <rect width="1200" height="700" rx="24" fill="url(#halo)"/>
 <g transform="translate(36,26) scale(0.75)"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c4dff"/><stop offset="1" stop-color="#3a16b5"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#lg)"/><g transform="matrix(1.12 0 0 1.12 -3.84 -3.84)"><path d="M32 14 50 23 32 32 14 23Z" fill="#fff"/><path d="M14 28 32 37 50 28V32L32 41 14 32Z" fill="#fff" fill-opacity=".78"/><path d="M14 37 32 46 50 37V41L32 50 14 41Z" fill="#fff" fill-opacity=".5"/><path d="M32 18.4 25 24.6H39Z" fill="none" stroke="#5b2ee5" stroke-width="1.6" stroke-linejoin="round"/><circle cx="32" cy="18.4" r="2.3" fill="#5b2ee5"/><circle cx="25" cy="24.6" r="2.3" fill="#5b2ee5"/><circle cx="39" cy="24.6" r="2.3" fill="#00c2a8"/></g></g>
 <text x="96" y="52" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f5f3ff" text-anchor="start">Stratum CC</text>
-<text x="96" y="78" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#a5a1c9" text-anchor="start">One HA address for every engine</text>
+<text x="96" y="78" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#a5a1c9" text-anchor="start">Stratum HA: one address for every engine</text>
 <g><circle cx="1122" cy="46" r="6" fill="#2dd4bf"><animate attributeName="opacity" dur="1.6s" repeatCount="indefinite" values="1;0.25;1"/></circle><text x="1108" y="52" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#2dd4bf" text-anchor="end">live</text></g>
 <rect x="350" y="100" width="140" height="48" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#a78bfa" stroke-opacity="0.5"/>
 <g fill="none" stroke="#a78bfa" stroke-width="2"><rect x="368" y="114" width="22" height="18" rx="3"/><path d="M372,138 h14"/></g>
