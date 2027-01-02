@@ -86,6 +86,7 @@ One console replaces the separate tools and scripts each database engine usually
 ### A witness in a third site
 
 <p align="center"><img src="images/dr-witness.svg" alt="Animation: a witness at 203.0.113.50 in a third site checks the database port of every server of the main site (192.0.2.11 to .13) and the DR site (198.51.100.11 to .13); the main site is cut off; after 60 seconds the witness and the controller agree, a critical alarm appears, a person clicks Fail over (witness confirms), the epoch goes up at the witness first, the DR site is promoted and db.example.com moves to 198.51.100.20" width="100%"></p>
+<p align="center"><b>Two data centres provide redundancy. A third witness provides independent confirmation. Together, they add another layer of confidence to disaster recovery failover.</b></p>
 <p align="center"><sub>A small witness (the same signed program, run as <code>stratum witness</code>) watches both sites from a third place and holds each DR pair's epoch. When it and the controller both lose the main site, the failover becomes one click. Nothing moves by itself. Example addresses. <a href="https://stratumcc.com/assets/docs/stratum-cc-dr-witness-guide.pdf">DR Witness Guide (PDF)</a></sub></p>
 
 1. **The controller** is one Linux server with the web console. It keeps secrets encrypted and runs every task as a job with a full log.
